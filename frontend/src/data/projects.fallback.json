@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ha-wordpress",
+    "name": "Highly available WordPress on AWS",
+    "summary": "Modular Terraform for a three-tier WordPress site across two Availability Zones. Deployed, failover-tested, then destroyed.",
+    "stack": [
+      "Terraform",
+      "AWS",
+      "CloudFront",
+      "ALB",
+      "Auto Scaling",
+      "RDS"
+    ],
+    "when": "Nov – Dec 2026",
+    "kind": "Personal project",
+    "status": "Deployed, tested, destroyed",
+    "repo": "https://github.com/dayanajad/highly-available-wordpress-aws",
+    "featured": true
+  },
+  {
+    "id": "this-site",
+    "name": "This portfolio",
+    "summary": "React on Cloudflare Pages talking to a Node.js API on EC2 over HTTPS. The status on this page is that API answering.",
+    "stack": [
+      "React",
+      "Node.js",
+      "EC2",
+      "Cloudflare"
+    ],
+    "when": "Dec 2026",
+    "kind": "DevOps class lab",
+    "status": "Live while the lab runs",
+    "repo": "https://github.com/dayanajad/devops-2nd-class-lab"
+  },
+  {
+    "id": "gitlab-ci",
+    "name": "GitLab CI/CD pipeline",
+    "summary": "Build, test and deploy stages. A failing pytest run blocks the deploy; the image is tagged with the commit ID and pushed to the registry.",
+    "stack": [
+      "GitLab CI",
+      "Docker",
+      "pytest"
+    ],
+    "when": "Dec 2026",
+    "kind": "Hands-on lab",
+    "status": "Done"
+  },
+  {
+    "id": "ec2-nginx",
+    "name": "Linux web server on EC2",
+    "summary": "Launched Ubuntu 24.04 with the AWS CLI, locked the security group to one IP, served a Node.js app behind Nginx and systemd.",
+    "stack": [
+      "AWS CLI",
+      "EC2",
+      "Nginx",
+      "systemd"
+    ],
+    "when": "Dec 2026",
+    "kind": "Guided class lab",
+    "status": "Done"
+  },
+  {
+    "id": "minishell",
+    "name": "minishell",
+    "summary": "A Unix shell in C, with a teammate: parsing to a syntax tree, pipes, redirections, heredoc, && and ||, wildcards and signals.",
+    "stack": [
+      "C",
+      "Unix",
+      "fork / execve"
+    ],
+    "when": "2025 – 2026",
+    "kind": "42 KL project",
+    "status": "Completed",
+    "repo": "https://github.com/dayanajad/minishell"
+  },
+  {
+    "id": "born2beroot",
+    "name": "Born2beRoot",
+    "summary": "A Debian server from scratch: encrypted LVM, sudo rules, password policy, UFW, SSH on port 4242 and a cron monitoring script.",
+    "stack": [
+      "Debian",
+      "LVM",
+      "UFW",
+      "SSH",
+      "Bash"
+    ],
+    "when": "2025 – 2026",
+    "kind": "42 KL project",
+    "status": "Completed",
+    "repo": "https://github.com/dayanajad/born2beroot"
+  },
+  {
+    "id": "netpractice",
+    "name": "NetPractice",
+    "summary": "Ten broken networks fixed by hand: IP addressing, subnet masks, gateways and routing tables. Three random levels solved live at the defence.",
+    "stack": [
+      "TCP/IP",
+      "Subnetting",
+      "Routing"
+    ],
+    "when": "2025 – 2026",
+    "kind": "42 KL project",
+    "status": "Completed",
+    "repo": "https://github.com/dayanajad/netpractice"
+  },
+  {
+    "id": "philosophers",
+    "name": "Philosophers",
+    "summary": "The dining philosophers problem with POSIX threads and mutexes, without data races or deadlocks.",
+    "stack": [
+      "C",
+      "pthreads",
+      "Mutexes"
+    ],
+    "when": "2025 – 2026",
+    "kind": "42 KL project",
+    "status": "Completed",
+    "repo": "https://github.com/dayanajad/philosophers"
+  },
+  {
+    "id": "cub3d",
+    "name": "cub3D",
+    "summary": "A raycasting engine in C that renders a first-person 3D view from a 2D map file, with a full map parser.",
+    "stack": [
+      "C",
+      "MiniLibX",
+      "Raycasting"
+    ],
+    "when": "2025 – 2026",
+    "kind": "42 KL project",
+    "status": "Completed",
+    "repo": "https://github.com/dayanajad/cub3d"
+  }
+]

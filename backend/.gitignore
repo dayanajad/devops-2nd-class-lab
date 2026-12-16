@@ -1,0 +1,6 @@
+node_modules/
+.env
+# Runtime data: messages contain visitors' emails, never commit them.
+data/messages.json
+data/stats.json
+data/*.tmp

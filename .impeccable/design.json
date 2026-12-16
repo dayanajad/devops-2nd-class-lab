@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T23:10:26.317129+00:00",
+  "title": "Design System: Dayana Jad, Cloud & DevOps portfolio",
+  "extensions": {
+    "colorMeta": {
+      "al-hi": {
+        "role": "neutral",
+        "displayName": "Space Grey Highlight"
+      },
+      "al-1": {
+        "role": "neutral",
+        "displayName": "Space Grey"
+      },
+      "al-2": {
+        "role": "neutral",
+        "displayName": "Space Grey Base",
+        "tonalRamp": [
+          "#101114",
+          "#1f2024",
+          "#2b2d32",
+          "#3a3c42",
+          "#4a4c53",
+          "#7d7f87",
+          "#b9bbc3",
+          "#eeeef2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink"
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Ink"
+      },
+      "term": {
+        "role": "neutral",
+        "displayName": "Terminal"
+      },
+      "vinyl-edge": {
+        "role": "neutral",
+        "displayName": "Kiss-cut Edge"
+      },
+      "vinyl-white": {
+        "role": "neutral",
+        "displayName": "Vinyl White"
+      },
+      "vinyl-ink": {
+        "role": "neutral",
+        "displayName": "Vinyl Ink"
+      },
+      "pink": {
+        "role": "primary",
+        "displayName": "Live Pink",
+        "tonalRamp": [
+          "#3d0a22",
+          "#6b1240",
+          "#a3124c",
+          "#d93d82",
+          "#ff6fae",
+          "#ff9cc8",
+          "#ffd3e6",
+          "#fff0f6"
+        ]
+      },
+      "pink-soft": {
+        "role": "primary",
+        "displayName": "Sticker Pink"
+      },
+      "pink-deep": {
+        "role": "primary",
+        "displayName": "Pink Ink"
+      },
+      "vinyl-green": {
+        "role": "tertiary",
+        "displayName": "Vinyl Green"
+      },
+      "ok-green": {
+        "role": "tertiary",
+        "displayName": "OK Green",
+        "tonalRamp": [
+          "#0b2e17",
+          "#136c34",
+          "#2a9d55",
+          "#3fc46f",
+          "#57e389",
+          "#8aedac",
+          "#c2f6d4",
+          "#ecfdf2"
+        ]
+      },
+      "tint-blue": {
+        "role": "tertiary",
+        "displayName": "Blueprint Blue"
+      },
+      "tint-apricot": {
+        "role": "tertiary",
+        "displayName": "Apricot"
+      },
+      "tint-mint": {
+        "role": "tertiary",
+        "displayName": "Mint"
+      },
+      "terraform-purple": {
+        "role": "tertiary",
+        "displayName": "Terraform Purple"
+      },
+      "aws-navy": {
+        "role": "tertiary",
+        "displayName": "AWS Navy"
+      },
+      "aws-orange": {
+        "role": "tertiary",
+        "displayName": "AWS Orange"
+      },
+      "docker-blue": {
+        "role": "tertiary",
+        "displayName": "Docker Blue"
+      },
+      "linux-yellow": {
+        "role": "tertiary",
+        "displayName": "Linux Yellow"
+      },
+      "linkedin-blue": {
+        "role": "tertiary",
+        "displayName": "LinkedIn Blue"
+      },
+      "school-black": {
+        "role": "tertiary",
+        "displayName": "42 Black"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the name sticker only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Station titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Station sub-headings; sticker and project titles at 1.15–1.5rem."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Station intro paragraphs, max 62ch, secondary ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Meta lines, chips, label strip, diagram labels; sentence case."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Live data and code only."
+      }
+    },
+    "finish": {
+      "name": "space grey",
+      "mode": "dark only by decision",
+      "line": "rgb(255 255 255 / 0.13)",
+      "panel": "rgb(255 255 255 / 0.045)",
+      "sheet": "#2f3036",
+      "under": "#232428",
+      "emblem-off": "#4a4c53",
+      "accent-ink": "#ff8cc0"
+    },
+    "shadows": [
+      {
+        "name": "shadow",
+        "value": "0 1px 0 rgb(0 0 0 / 0.25), 0 8px 18px -6px rgb(0 0 0 / 0.7)",
+        "purpose": "Resting vinyl: stickers, chip stickers, nodes, backing sheet."
+      },
+      {
+        "name": "shadow-lift",
+        "value": "0 2px 0 rgb(0 0 0 / 0.2), 0 22px 32px -10px rgb(0 0 0 / 0.75)",
+        "purpose": "Hovered/focused sticker; landing start."
+      },
+      {
+        "name": "lid-bevel",
+        "value": "inset 0 1px 0 rgb(255 255 255 / 0.22), inset 0 0 0 1px rgb(255 255 255 / 0.04)",
+        "purpose": "Lid top edge."
+      },
+      {
+        "name": "emblem-glow",
+        "value": "drop-shadow(0 0 14px rgb(255 111 174 / 0.95)) drop-shadow(0 0 48px rgb(255 111 174 / 0.6))",
+        "purpose": "Cat emblem while API is up."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid #ff6fae; outline-offset: 3px (5px on stickers)",
+        "purpose": "All focus-visible."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All transitions and the landing."
+      },
+      {
+        "name": "land",
+        "value": "0.9s ease-out, from translateY(-28px) rotate(r-10deg) scale(1.08), delay --i*70ms+80ms",
+        "purpose": "Stickers land in earned order."
+      },
+      {
+        "name": "peel-lift",
+        "value": "0.45s ease-out on transform, box-shadow, corner size 0→30px",
+        "purpose": "Sticker hover/focus."
+      },
+      {
+        "name": "breathe",
+        "value": "4.5s ease-in-out infinite",
+        "purpose": "Lit emblem glow."
+      },
+      {
+        "name": "flicker",
+        "value": "1.2–1.4s ease-in-out infinite, opacity 0.55",
+        "purpose": "Checking state."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animations off, transitions 0.01ms",
+        "purpose": "prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lid-6col",
+        "value": "1080px"
+      },
+      {
+        "name": "single-column",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Sticker",
+      "kind": "custom",
+      "refersTo": "sticker",
+      "description": "The core unit: vinyl inside a white kiss-cut border, rotated, lifting on hover.",
+      "html": "<a class=\"ds-sticker\" href=\"#\" style=\"--r:-3deg\">GitHub <svg class=\"ds-arrow\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5 11 L11 5 M6 5 H11 V10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-sticker{position:relative;display:inline-flex;align-items:center;gap:.4rem;padding:.9rem 1.15rem;border:6px solid var(--vinyl-edge);border-radius:16px;background:#f4f4f7;color:#17171b;box-shadow:var(--shadow);transform:rotate(var(--r,-2deg));transition:transform .45s var(--ease-out),box-shadow .45s var(--ease-out);text-decoration:none;font-family:'Bricolage Grotesque',Figtree,sans-serif;font-weight:800;cursor:pointer}.ds-sticker:hover,.ds-sticker:focus-visible{transform:rotate(calc(var(--r,-2deg)*.4)) translateY(-5px);box-shadow:var(--shadow-lift)}.ds-sticker:focus-visible{outline:3px solid var(--pink);outline-offset:5px}.ds-sticker:active{transform:translateY(-2px)}.ds-arrow{width:.95em;height:.95em}"
+    },
+    {
+      "name": "Name Sticker",
+      "kind": "card",
+      "refersTo": "sticker-name",
+      "description": "The largest sticker, pink vinyl, carrying the name and pitch.",
+      "html": "<div class=\"ds-name\"><h1>Dayana Jad</h1><p class=\"ds-role\">Junior Cloud &amp; DevOps engineer.</p><p class=\"ds-avail\">Available from January 2027</p></div>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-name{display:inline-block;padding:1.6rem 1.8rem;border:8px solid var(--vinyl-edge);border-radius:16px;background:var(--pink-soft);color:var(--pink-deep);box-shadow:var(--shadow);transform:rotate(-1.5deg)}.ds-name h1{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:4rem;font-weight:800;line-height:.9;letter-spacing:-.04em}.ds-role{margin:1rem 0 0;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.5rem}.ds-avail{margin:1rem 0 0;padding-top:.75rem;border-top:2px dashed rgb(42 15 30 / .3);font-weight:600;font-size:.95rem}"
+    },
+    {
+      "name": "Sticker Button",
+      "kind": "button",
+      "refersTo": "sticker-button",
+      "description": "The only button style: a white sticker with a trailing arrow.",
+      "html": "<button class=\"ds-sticker ds-btn\" type=\"button\">See my work <svg class=\"ds-arrow\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M2.5 8 H13 M9 4 L13 8 L9 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-sticker{position:relative;display:inline-flex;align-items:center;gap:.4rem;padding:.9rem 1.15rem;border:6px solid var(--vinyl-edge);border-radius:16px;background:#f4f4f7;color:#17171b;box-shadow:var(--shadow);transform:rotate(var(--r,-2deg));transition:transform .45s var(--ease-out),box-shadow .45s var(--ease-out);text-decoration:none;font-family:'Bricolage Grotesque',Figtree,sans-serif;font-weight:800;cursor:pointer}.ds-sticker:hover,.ds-sticker:focus-visible{transform:rotate(calc(var(--r,-2deg)*.4)) translateY(-5px);box-shadow:var(--shadow-lift)}.ds-sticker:focus-visible{outline:3px solid var(--pink);outline-offset:5px}.ds-sticker:active{transform:translateY(-2px)}.ds-arrow{width:.95em;height:.95em}.ds-btn{padding:.75rem 1.2rem;border-width:5px;font-family:Figtree,sans-serif;font-weight:700;font-size:1rem}.ds-btn:disabled{cursor:not-allowed;opacity:.6}"
+    },
+    {
+      "name": "Project Sticker",
+      "kind": "card",
+      "refersTo": "project-sticker",
+      "description": "A project on the backing sheet, tinted, with a dashed meta line.",
+      "html": "<article class=\"ds-proj\"><h3>GitLab CI/CD pipeline</h3><p>Build, test and deploy stages with pytest and Docker-in-Docker.</p><div class=\"ds-meta\">GitLab CI · Docker · <span>Done</span></div></article>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-proj{max-width:20rem;padding:1.15rem 1.3rem 1.2rem;border:6px solid var(--vinyl-edge);border-radius:18px;background:#ffe2b8;color:#17171b;box-shadow:var(--shadow);transform:rotate(1.5deg);transition:transform .45s var(--ease-out),box-shadow .45s var(--ease-out)}.ds-proj:hover,.ds-proj:focus-within{transform:rotate(0) translateY(-4px);box-shadow:var(--shadow-lift)}.ds-proj h3{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-size:1.35rem}.ds-proj p{margin:.4rem 0 0;font-size:.97rem;color:#33333c}.ds-meta{margin-top:.8rem;padding-top:.6rem;border-top:2px dashed rgb(23 23 27 / .2);font-size:.82rem;font-weight:600;color:#45454f}.ds-meta span{color:#136c34}"
+    },
+    {
+      "name": "Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Outline pills for tags; sticker chips and dashed 'learning next' chips in the toolbox.",
+      "html": "<ul class=\"ds-chips\"><li>Terraform</li><li class=\"ds-chip-stk\">Docker Compose</li><li class=\"ds-chip-next\">Python for automation</li></ul>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-chips{display:flex;flex-wrap:wrap;gap:.65rem;padding:0;list-style:none}.ds-chips li{padding:.2rem .6rem;border:1.5px solid currentColor;border-radius:999px;font-size:.82rem;font-weight:600}.ds-chips .ds-chip-stk{padding:.35rem .75rem;border:4px solid var(--vinyl-edge);border-radius:10px;background:#d3e5ff;color:#17171b;font-weight:700;box-shadow:var(--shadow);transform:rotate(-2deg)}.ds-chips .ds-chip-next{border:2px dashed var(--ink-2);border-radius:10px;padding:.35rem .75rem}"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "custom",
+      "refersTo": "status-pill",
+      "description": "Live API readout under the emblem; dot is amber checking, green up, grey down.",
+      "html": "<a class=\"ds-pill\" href=\"#\"><span class=\"ds-dot\"></span><span class=\"ds-mono\">api up · 27 ms</span></a>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-pill{display:inline-flex;align-items:center;gap:.6rem;padding:.5rem 1rem;border-radius:999px;background:rgb(14 15 17 / .85);border:1px solid rgb(255 255 255 / .12);color:var(--pink-soft);font-size:.88rem;text-decoration:none}.ds-pill:focus-visible{outline:3px solid var(--pink);outline-offset:3px}.ds-pill:hover{border-color:rgb(255 255 255 / .3)}.ds-dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}.ds-mono{font-family:'JetBrains Mono',ui-monospace,monospace;letter-spacing:-.01em;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Readout",
+      "kind": "card",
+      "refersTo": "readout",
+      "description": "Terminal panel for live API data in mono rows.",
+      "html": "<div class=\"ds-readout\"><div class=\"ds-head\"><span class=\"ds-dot\"></span>GET /api/status</div><dl><div><dt>status</dt><dd class=\"ds-up\">up</dd></div><div><dt>uptime</dt><dd>3m 44s</dd></div></dl><div class=\"ds-act\"><button type=\"button\">Ping again</button></div></div>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-readout{max-width:26rem;border-radius:18px;background:var(--term);color:#e6e6ea;border:1px solid rgb(255 255 255 / .08);overflow:hidden;font-family:'JetBrains Mono',ui-monospace,monospace}.ds-head{display:flex;align-items:center;gap:.6rem;padding:.8rem 1.2rem;border-bottom:1px solid rgb(255 255 255 / .08);font-size:.85rem;color:#b9bbc3}.ds-dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--ok)}.ds-readout dl{margin:0;padding:.8rem 1.2rem;font-size:.92rem}.ds-readout dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.3rem 0}.ds-readout dt{color:#8f919a}.ds-readout dd{margin:0}.ds-up{color:var(--ok)}.ds-act{padding:.8rem 1.2rem;border-top:1px solid rgb(255 255 255 / .08)}.ds-act button{padding:0;border:0;background:none;color:#e6e6ea;font:600 .92rem Figtree,sans-serif;text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:.2em;cursor:pointer}.ds-act button:hover{text-decoration-thickness:2px}.ds-act button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact form field with pink caret and pink focus ring.",
+      "html": "<label class=\"ds-label\">Your name<input class=\"ds-input\" type=\"text\"></label>",
+      "css": ":host{--vinyl-edge:#fbfbfd;--pink:#ff6fae;--pink-soft:#ffd3e6;--pink-deep:#2a0f1e;--ok:#57e389;--term:#101114;--ink:#eeeef2;--ink-2:#b9bbc3;--al-2:#1f2024;--line:rgb(255 255 255 / .13);--panel:rgb(255 255 255 / .045);--ease-out:cubic-bezier(0.16,1,0.3,1);--shadow:0 1px 0 rgb(0 0 0 / .25),0 8px 18px -6px rgb(0 0 0 / .7);--shadow-lift:0 2px 0 rgb(0 0 0 / .2),0 22px 32px -10px rgb(0 0 0 / .75);font-family:Figtree,system-ui,sans-serif;color:var(--ink)}.ds-label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}.ds-input{width:100%;padding:.7rem .85rem;border:1.5px solid var(--line);border-radius:12px;background:var(--al-2);color:var(--ink);font:400 1rem Figtree,sans-serif;caret-color:var(--pink);transition:border-color .2s}.ds-input:hover{border-color:var(--ink-2)}.ds-input:focus-visible{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px rgb(255 111 174 / .3)}.ds-input[aria-invalid=true]{border-color:#ff6b6b}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sticker Laptop Lid",
+    "overview": "The page is Dayana's own laptop lid. The ground is brushed aluminium: a soft radial light falloff over a fine horizontal grain (1px lines every 3px). Everything that matters sits on it as a die-cut vinyl sticker, and each sticker stands for something actually built, earned or running. The laptop has one finish, space grey: the site is dark only. A second, light finish was built and then removed at Dayana's request, so the world is single-finish by decision.\n\nThe lid has one live element. In the middle sits a cat emblem that glows pink only while the real backend answers, and a status pill under it shows the live readout. Below the lid, the page is a series of fixed stations (Work, Projects, Journey, This site, Contact) on the same aluminium. The sticker vocabulary carries through them: project stickers on a backing sheet, sticker chips in the toolbox, sticker buttons. A terminal-dark readout surface holds the live data. The world rejects the standard developer portfolio of a dark hero with project cards.",
+    "keyCharacteristics": [
+      "Space-grey brushed aluminium ground, dark only, with no theme toggle.",
+      "Die-cut stickers with thick white kiss-cut borders, small rotations, soft lifted shadows and a corner that peels on hover.",
+      "Hot pink is reserved for live signals and focus. Brand colours appear only on their own stickers.",
+      "Mono type only for live data and code.",
+      "One authored SVG arrow set and no glyph icons."
+    ],
+    "rules": [
+      {
+        "name": "The Reserved Pink Rule",
+        "body": "Hot pink (#ff6fae) marks things that are alive or focused: the lit emblem, the focus ring, selection, the caret and link underlines. The pet-cat sticker is the user's own exception (\"pink and cats\"). Sticker Pink (#ffd3e6) belongs to the name sticker. No other surface becomes pink just to decorate.",
+        "section": "colors"
+      },
+      {
+        "name": "The Brand-on-its-own-Sticker Rule",
+        "body": "A tech brand's colour appears only on that brand's sticker. It never tints a section, a heading or a control.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Finish Rule",
+        "body": "The lid is space grey, and only space grey. The site is dark only by decision, so new surfaces add no light theme, no `[data-theme]` selectors and no finish toggle.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Means Live Rule",
+        "body": "If it isn't data a machine produced or code a person types, it isn't set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only Vinyl Casts Shadows Rule",
+        "body": "Panels, forms and readouts are flat. Shadows belong to things that are physically stuck on.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put every new proof on a sticker with a white kiss-cut border (4–8px #fbfbfd), its own rotation, and `shadow` that lifts to `shadow-lift` on hover.",
+      "Do keep hot pink (#ff6fae) for the live emblem, focus, selection, the caret and link underlines.",
+      "Do set live data and code in JetBrains Mono with tabular numbers, and nothing else.",
+      "Do use the authored `Arrow` SVG for every \"opens elsewhere\" or \"flows into\" cue.",
+      "Do design every new surface for the space-grey finish only. The site is dark by decision.",
+      "Do honour `prefers-reduced-motion`: no landing, breathing or flicker animations."
+    ],
+    "donts": [
+      "Don't let a brand colour leave its own sticker.",
+      "Don't add shadows to panels, forms or readouts. Only vinyl casts shadows.",
+      "Don't add uppercase, letter-spaced kicker or eyebrow labels above titles. Labels use sentence case at 600 weight.",
+      "Don't use text glyph arrows (↗ →) or icon-font icons.",
+      "Don't add a light theme, a `[data-theme]` switch or a finish toggle.",
+      "Don't fall back to a dark hero with a grid of identical project cards."
+    ]
+  }
+}
