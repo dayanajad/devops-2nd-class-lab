@@ -80,7 +80,7 @@ export function ThisSite({ status }) {
         How this site runs
       </h2>
       <p className="lead">
-        This portfolio is my DevOps class project too: a static frontend and a separate backend, deployed to different places and connected over HTTPS. The panel on the right is the real API answering right now.
+        This portfolio is my DevOps class project too: a static frontend and a separate backend, deployed to different places and connected over HTTPS. The status panel is the real API answering right now.
       </p>
       <div className="site-cols">
         <ol className="hops">

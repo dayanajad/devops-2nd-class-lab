@@ -76,11 +76,11 @@ export function Contact({ apiState }) {
         <form className="contact-form" onSubmit={submit} noValidate>
           {asleep && (
             <p className="form-banner" role="status">
-              The API is asleep right now, so this form can’t send. Email works:{' '}
+              The contact form sleeps when the API does. Email works:{' '}
               <a href={`mailto:${profile.email}`}>{profile.email}</a>
             </p>
           )}
-          <fieldset disabled={asleep || sending}>
+          <fieldset disabled={asleep || sending} hidden={asleep}>
             <legend className="visually-hidden">Send me a message</legend>
             <label>
               <span>Your name</span>

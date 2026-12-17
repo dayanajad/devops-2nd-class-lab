@@ -187,7 +187,7 @@ Neutral metal and near-white vinyl carry the page. Saturated colour appears only
 ## Layout
 
 - **Lid:** fills the first viewport (min-height 100svh), with a 28px rounded top, inset clamp(0.5rem, 1.6vw, 1.5rem) from the window. A hinge bar sits centred on its bottom edge. Content max width is 1360px.
-- **Lid grid:** a strict 12-column by 6-row grid of named areas. Every sticker has a seat. On desktop, a few stickers overlap their neighbours on purpose with negative margins. The grid drops to 6 columns at 1080px or less and to 4 columns at 760px or less, where the lid goes edge to edge with no radius.
+- **Lid grid:** a strict 12-column by 6-row grid of named areas. Every sticker has a seat. On desktop, a few stickers overlap their neighbours on purpose with negative margins. The grid drops to 6 columns at 1080px or less. At 760px or less it becomes a **mini lid**: a framed, rounded 6-column lid with its own hinge that fits on about one phone screen, with fewer stickers (first terminal, how this site runs and LinkedIn are hidden; that information lives in Journey, This site and Contact). Stickers there still overlap and tilt, placed with explicit grid rows and columns. Never stack the lid into a single column.
 - **Stations:** max width 1180px, top padding `section` (clamp 4.5–8.5rem), side padding `gutter` (clamp 1.25–3rem). The two-column layouts (work, evidence, site, contact, toolbox) collapse to one column at 760px or less.
 - **Rhythm:** the grid gap is clamp(0.6–1.1rem). Sub-headings sit 3.5rem above their content and 1rem below their heading. On the backing sheet, project stickers in the big row are offset vertically (2.25rem and 0.75rem) so that it reads as stuck by hand.
 
