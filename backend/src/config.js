@@ -21,7 +21,7 @@ export const config = {
   // Only these websites may call the API from a browser (CORS).
   allowedOrigins: list(
     process.env.ALLOWED_ORIGINS,
-    'http://localhost:5173,https://dayana-lab.click,https://www.dayana-lab.click',
+    'http://localhost:5173,https://dayana-lab.click,https://www.dayana-lab.click,https://portfolio.dayana-lab.click',
   ),
   // Also allow Cloudflare Pages preview links like https://abc123.my-project.pages.dev
   allowPagesPreviews: process.env.ALLOW_PAGES_PREVIEWS !== 'false',
